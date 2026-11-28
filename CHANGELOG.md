@@ -5,6 +5,15 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.11.0] - 2026-11-28
+
+### Added
+- `xunlei-pan-download` — 迅雷网盘分享下载：终端扫码登录（pan 网页 token，非 device-code）、服务端转存、递归目录、缺项补转存、图片多线程/断点续传、zip/APK 直链回退与自动清理；不依赖迅雷客户端。含 6 文件夹 / 242 文件 / 1.27 GB 实测记录与 API 备注。
+
+### Changed
+- Regenerated README index (164 skills)
+- `requirements.txt`: added `playwright`, `opencv-python`, `zxing-cpp` (xunlei terminal QR login)
+
 ## [1.10.0] - 2026-11-17
 
 ### Added

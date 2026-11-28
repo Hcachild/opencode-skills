@@ -34,5 +34,10 @@ filelock>=3.16.0
 # ppt-design-skill: editable PPTX rendering engine
 pptx-designer>=1.0.0b8
 
-# ucpan-download: QR code rendering for ucpan-login.py
+# ucpan-download / xunlei-pan-download: QR code rendering for login helpers
 qrcode>=7.4
+
+# xunlei-pan-download: terminal QR login via headless Chrome + QR decoding
+playwright>=1.40.0
+opencv-python>=4.8.0
+zxing-cpp>=2.0.0

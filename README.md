@@ -1,6 +1,6 @@
 # opencode-skills
 
-Personal collection of 163 opencode agent skills.
+Personal collection of 164 opencode agent skills.
 
 ## Quick Start
 
@@ -105,7 +105,7 @@ opencode-skills/
 └── README.md            # This file
 ```
 
-## Skill Index (163 skills)
+## Skill Index (164 skills)
 
 | # | Skill | Description |
 |---|-------|-------------|
@@ -272,4 +272,5 @@ opencode-skills/
 | 161 | [writing-great-skills](skills/writing-great-skills) | Reference for writing and editing skills well — the vocabulary and principles that make a skill pred... |
 | 162 | [writing-plans](skills/writing-plans-0.1.0) | Use when you have a spec or requirements for a multi-step task, before touching code |
 | 163 | [writing-shape](skills/writing-shape) | Writing, exploit — shape raw material into an article, paragraph by paragraph. |
+| 164 | [xunlei-pan-download](skills/xunlei-pan-download) | Download 迅雷网盘 (pan.xunlei.com/s/...) share links with terminal QR login, server-side transfer, recursive multi-threaded download, resume, archive fallback and cleanup; no Xunlei desktop client. |
 
